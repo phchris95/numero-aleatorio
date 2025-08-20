@@ -1,0 +1,107 @@
+* {
+    
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+/*  */
+body {
+
+    background-color: #000000;
+    display: flex; /* Em geral serve para organizar os item em colunas ou linhas e habilita outras configurações */
+    justify-content: center;  /* é usado para centralizar o item no eixo determinado pela propriedade "flex-direction" */
+    align-items: center;  /*é usada para alinhar itens ao longo do eixo transversal (o oposto do eixo principal) */
+    flex-direction: column; /* Determina a direção do item, nesse caso o column, centraliza os itens no eixo vertical */
+
+}
+
+.img-dice {
+
+    width: 300px;
+
+}
+
+h1 {
+
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+    color:#ffffff;
+    margin-bottom: 29px;
+
+}
+
+input {
+
+    width: 300px;
+    height: 50px;
+    border-radius: 14px;
+    border-width: 1px;
+    background-color: #404040;
+    padding-left: 16px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px;
+    color: #ffffff;
+
+}
+
+/* Remove as setas nos navegadores WebKit (Chrome, Safari, Edge) */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+button {
+
+    width: 300px;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 79px;
+    margin-bottom: 20px;
+    background-color: #AEC346;
+    font-weight: 700;
+    font-size: 30px;
+    color: #ffffff;
+    cursor: pointer;
+
+}
+ button:hover {
+
+    opacity: 0.8;
+
+ }
+
+ button:active {
+
+    opacity: 0.6;
+
+ }
+
+
+ .result-container {
+
+    width: 300px;
+    height: 200px;
+    border: 3px solid #DE0000;
+    border-radius: 20px;
+    color: #ffffff;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 25px;
+    text-align: center;
+    padding: 10px;
+
+ }
+
+ .drawn-number {
+
+    margin-top: 35px;
+    font-size: 45px;
+    color: #DE0000;
+
+ }
